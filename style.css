@@ -1,0 +1,314 @@
+
+
+/* 
+
+.bai-jamjuree-regular {
+  font-family: "Bai Jamjuree", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+.bai-jamjuree-semibold {
+  font-family: "Bai Jamjuree", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+} */
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  font-size: 18px;
+  font-family: "Bai Jamjuree", sans-serif;
+  background-image: url(/images/bg-header-desktop.png);
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-color: white;
+  line-height: 1.6;
+}
+
+.container{
+  max-width: 1440px;
+  margin: auto;
+  padding: 20px;
+}
+header{
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+header p,.first-section p, .third-section p, .fourth-section p, .fifth-section p{
+  max-width: 700px;
+  color: hsl(201, 11%, 66%);
+  font-family:  "Bai Jamjuree", sans-serif;
+}
+h1,h2,h3{
+  font-family:  "Bai Jamjuree", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+  color: hsl(210, 10%, 33%);
+  margin-bottom: 20px;
+}
+
+.logo{
+  margin-top: 60px;
+
+}
+.logo img{
+  width: 80px;
+  margin-bottom: 20px;
+
+}
+.logo p{padding: 0 30px;
+
+}
+.btn{
+  padding: 15px 40px;
+  border: none;
+  border-radius: 30px;
+  margin-bottom: 80px;
+}
+.button{
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.button a{
+  text-decoration: none;
+  color: white;
+}
+
+.ios{
+  background-color: hsl(171, 66%, 44%);
+  box-shadow: 0 10px 20px hsla(171, 66%, 44%, 0);
+
+}
+.ios:hover{
+   background-color: hsla(171, 66%, 44%, 0.9);
+   cursor: pointer;
+}
+.mac{
+  background-color: hsl(233, 100%, 69%);
+  box-shadow: 0 10px 20px hsla(233, 100%, 60%, 0)
+}
+.mac:hover{
+  background-color: hsl(233, 100%, 69%);
+  cursor: pointer;
+}
+@media (max-width: 500px){
+  header{
+    background-image: url(/images/bg-header-mobile.png);
+    background-repeat: no-repeat;
+    background-size: contain;
+  }
+  .button{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    align-items: center;
+  }
+  .btn{
+    width: 240px;
+    margin: 0;
+  }
+  .mac{
+    margin-bottom: 40px;
+  }
+}
+.first-section{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+@media (max-width: 500px){
+  h1,h2{
+    font-size: 35px;
+  }
+}
+
+.second-section{
+  display: flex;
+  align-items: center;
+  gap: 150px;
+  text-align: left;
+  padding: 80px 0;
+}
+
+.second-section div img{
+  margin-left: -160px;
+  flex: 1;
+}
+.section2{
+  flex: 1;
+  margin-bottom: 20px;
+}
+.content2{
+  padding: 30px 0;
+}
+.content2 p{
+  max-width: 370px;
+}
+
+@media (max-width: 500px){
+  .second-section{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 0 40px;
+    text-align: center;
+  }
+  .second-section div img{
+    margin: 0;
+    max-width: 100%;
+    margin-top: 40px;
+  }
+}
+.third-section{
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+.third-section img{
+  margin-top: 40px;
+}
+@media (max-width: 500px){
+  .third-section img{
+    max-width: 100%;
+  }
+}
+
+.fourth-section{
+  display: flex;
+ flex-direction: row;
+  gap: 40px;
+  text-align: center;
+  padding: 50px;
+  margin: 0 70px;
+}
+
+.fourth-section h4{
+  margin-top: 30px;
+  padding-bottom: 10px;
+}
+
+.fourth-section p{
+  color: hsl(201, 11%, 66%);
+  font-family:"Bai Jamjuree", sans-serif; 
+  padding-right: 55px;
+  font-size: smaller;
+}
+.snippet{
+  margin-top: 10px;
+}
+@media(max-width: 500px){
+  .fourth-section{
+    margin: 0;
+  }
+}
+
+.images img{
+  width: 50%;
+}
+.images{
+  display: grid;
+  grid-template-columns: repeat(5,1fr);
+  margin-top: 70px;
+  align-items: center;
+  justify-items: center;
+}
+@media(max-width: 500px){
+  .images{
+    display: grid;
+    grid-template-rows: repeat(5,1fr);
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    grid-template-columns: none;
+  }
+}
+.fifth-section{
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+a{
+  display: block;
+  text-decoration: none;
+  color: black;
+
+}
+.footer-logo{
+  width: 50px;
+}
+.main-footer{
+  background: #f5f6f8;
+  padding: 40px 0;
+  margin-top: 100px;
+}
+.footer-content{
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.footer-links{
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 15px 40px;
+}
+.footer-links a{
+  text-decoration: none;
+  color: hsl(210, 10%, 33%);
+  text-align: left;
+}
+
+.footer-links:hover{
+  color: hsl(171, 66%, 44%);
+
+}
+.social-icons{
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+}
+
+.x:hover{
+  color: hsl(171, 66%, 44%);
+}
+@media(max-width: 500px){
+  .footer-content{
+    display: flex;
+    flex-direction: column;
+  }
+  .footer-links{
+    display: grid;
+    grid-template-columns: none;
+    margin-left: 50px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+  }
+  .social-icons{
+    gap: 40px;
+  }
+}
